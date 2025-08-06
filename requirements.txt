@@ -1,0 +1,7 @@
+transformers
+accelerate
+langchain
+chromadb
+python-dotenv
+huggingface_hub
+pdfminer.six
